@@ -1,0 +1,16 @@
+{
+  "DESIGN_NAME": "sys_array",
+  "VERILOG_FILES": [
+    "dir::../rtl/sys_array.sv",
+    "dir::../rtl/processing_element.sv"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50, 
+  "SYNTH_STRATEGY": "AREA 3",
+  "RUN_POST_GRT_RESIZER_TIMING": true, 
+  "RUN_POST_GRT_DESIGN_REPAIR": true
+
+
+}
